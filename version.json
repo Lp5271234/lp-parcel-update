@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "notes": "3.1 更新：新增“快递超过 3 天未取”提醒；取件码卡片支持左滑快捷操作；右下角加号改为展开快捷面板并带旋转动画；更多设置改成圆形展开转场；取件码识别增强（支持全角括号取件码、凭码到件、兔喜/妈妈驿站等）；过滤中转、交易、签到等无关通知；界面去掉应用名。",
-  "url": "https://gh-proxy.com/https://github.com/Lp5271234/lp-parcel-update/releases/download/v3.1.0/LP-Parcel-Assistant-v3.1.0.apk",
-  "versionName": "3.1.0"
+  "versionName": "3.2.0",
+  "url": "https://gh-proxy.com/https://github.com/Lp5271234/lp-parcel-update/releases/download/v3.2.0/LP-Parcel-Assistant-v3.2.0.apk",
+  "versionCode": 9,
+  "notes": "3.2.0 最终版：本软件已停止更新与维护，感谢使用。本次关闭了 GitHub 日志上报功能，并清空了历史日志记录；此前版本的用户打开 App 会看到本版本更新提示。"
 }
